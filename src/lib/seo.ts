@@ -22,7 +22,7 @@ export function setPageMeta(opts: { title: string; description: string; path?: s
   });
 
   if (opts.path) {
-    const url = `https://alexmorgan.dev${opts.path}`; // CONFIG: production domain
+    const url = `https://portfolio-eight-phi-fon0l0avso.vercel.app${opts.path}`; // production domain
     upsertMeta('meta[property="og:url"]', { property: "og:url", content: url });
     let link = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!link) {

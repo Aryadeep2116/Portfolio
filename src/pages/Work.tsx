@@ -14,7 +14,7 @@ export default function Work() {
     setPageMeta({
       title: "Work — Aryadeep Biswas Portfolio",
       description:
-        "Selected projects by Alex Morgan: BuildItUp, an AI-powered project planning product, plus interface and website work. Case studies included.",
+        "Selected projects by Aryadeep Biswas: BuildItUp, an AI project planning product, Commit Log, a GitHub analytics dashboard, and website work. Case studies included.",
       path: "/work",
     });
   }, []);
@@ -109,6 +109,32 @@ export default function Work() {
                       </li>
                     ))}
                   </ul>
+                  {(project.liveUrl || project.sourceUrl) && (
+                    <div className="mt-5 flex flex-wrap gap-4 border-t border-border pt-5">
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-small font-semibold text-link"
+                        >
+                          Visit
+                          <ArrowUpRight size={14} aria-hidden />
+                        </a>
+                      )}
+                      {project.sourceUrl && (
+                        <a
+                          href={project.sourceUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-small font-semibold text-link"
+                        >
+                          Code
+                          <ArrowUpRight size={14} aria-hidden />
+                        </a>
+                      )}
+                    </div>
+                  )}
                 </article>
               </Reveal>
             ))}
