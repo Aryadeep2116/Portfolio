@@ -146,7 +146,7 @@ export default function CaseStudy() {
       operatingSystem: "Web",
       url: featuredProject.liveUrl,
       description: featuredProject.description,
-      author: { "@type": "Person", name: "Alex Morgan" },
+      author: { "@type": "Person", name: "Aryadeep Biswas" },
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
     });
     track("case_study_opened");
@@ -185,16 +185,18 @@ export default function CaseStudy() {
                 Try the live demo
                 <ArrowUpRight size={17} aria-hidden />
               </Button>
-              <Button
-                href={featuredProject.sourceUrl}
-                external
-                variant="secondary"
-                size="lg"
-                onClick={() => track("github_clicked", { source: "case_study" })}
-              >
-                <GithubIcon size={17} />
-                View source
-              </Button>
+              {featuredProject.sourceUrl ? (
+                <Button
+                  href={featuredProject.sourceUrl}
+                  external
+                  variant="secondary"
+                  size="lg"
+                  onClick={() => track("github_clicked", { source: "case_study" })}
+                >
+                  <GithubIcon size={17} />
+                  View source
+                </Button>
+              ) : null}
             </div>
           </Reveal>
         </Container>
