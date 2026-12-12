@@ -20,7 +20,7 @@ export const site = {
   email: "aryadeepbiswas014@gmail.com",
   phone: "+91 97483 79277",
 
-  location: "Remote — working with clients worldwide",
+  location: "Kolkata, India — working remotely worldwide",
 
   // CONFIG: keep this truthful. Set to "false" when you are not taking work.
   availability: {
@@ -38,11 +38,11 @@ export const site = {
 
   links: {
     // CONFIG: point these at your real profiles / repositories
-    github: "https://github.com/alexmorgan",
+    github: "https://github.com/Aryadeep2116",
     linkedin: "https://www.linkedin.com/in/aryadeep-biswas-09a416338/",
     builditup: "https://builditup.dpdns.org",
     // CONFIG: BuildItUp source repository — replace with the real repo URL
-    builditupSource: "https://github.com/alexmorgan/builditup",
+    builditupSource: "", // no public BuildItUp repo yet - leave empty so no Source button renders
     // CONFIG: optional booking link (Calendly etc.) — leave empty to hide
     calendar: "",
   },
