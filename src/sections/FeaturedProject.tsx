@@ -116,16 +116,18 @@ export function FeaturedProject() {
                 Read the case study
                 <ArrowRight size={16} aria-hidden />
               </Button>
-              <Button
-                href={featuredProject.sourceUrl}
-                external
-                variant="ghost"
-                size="md"
-                onClick={() => track("github_clicked", { project: "builditup" })}
-              >
-                <GithubIcon size={16} />
-                Source
-              </Button>
+              {featuredProject.sourceUrl ? (
+                <Button
+                  href={featuredProject.sourceUrl}
+                  external
+                  variant="ghost"
+                  size="md"
+                  onClick={() => track("github_clicked", { project: "builditup" })}
+                >
+                  <GithubIcon size={16} />
+                  Source
+                </Button>
+              ) : null}
             </div>
           </Reveal>
         </div>
