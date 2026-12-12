@@ -14,7 +14,7 @@ export default function Work() {
     setPageMeta({
       title: "Work — Aryadeep Biswas Portfolio",
       description:
-        "Selected projects by Alex Morgan: BuildItUp, an AI-powered project planning product, plus interface and website work. Case studies included.",
+        "Selected projects by Aryadeep Biswas: BuildItUp, an AI project planning product, Commit Log, a GitHub analytics dashboard, and website work. Case studies included.",
       path: "/work",
     });
   }, []);
